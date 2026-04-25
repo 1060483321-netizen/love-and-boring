@@ -1,0 +1,18 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/screens.rpy", line 69: end of line expected.
+    use title_backdrop if main_menu else rose_backdrop
+                       ^
+
+File "game/screens.rpy", line 181: The if statement is not a valid child of the textbutton statement.
+    textbutton "返回" style "menu_button" action MainMenu(confirm=False) if main_menu else Return()
+                                                                     ^
+
+File "game/screens.rpy", line 226: The if statement is not a valid child of the textbutton statement.
+    textbutton "返回" style "menu_button" action MainMenu(confirm=False) if main_menu else Return()
+                                                                     ^
+
+Ren'Py Version: Ren'Py 8.5.2.26010301
+Fri Apr 24 21:28:21 2026
