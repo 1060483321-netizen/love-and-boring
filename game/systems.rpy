@@ -6,6 +6,10 @@ default affection_xiaokui = 0
 default affection_zhongmang = 0
 default affection_ctpf = 0
 default affection_bc = 0
+default met_sy = False
+default sy_encounter_outcome = ""
+default met_ywm = False
+default met_fz = False
 
 default route_locked = False
 default chapter_2_unlocked = False

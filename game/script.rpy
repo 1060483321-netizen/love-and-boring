@@ -535,6 +535,9 @@ label chapter_end:
     hide zs
     hide ctpf
     hide bc
+    hide fz
+    hide sy
+    hide ywm
     n "当前版本结束。你现在可以直接存档。"
     n "后面继续更新章节时，会在这个基础上往后接，不会影响正常读档。"
 
